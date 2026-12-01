@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "Ab8G+b5I/hXY+ifMueWzO5eLdiFHGcfLQ+eE7ZkrRm7b4oV9nkZomenkRImZW+dC8HV4mpqnhdVSuq3p2qE/Bw==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":38,\"version\":\"0.1.109\",\"pub_date\":\"2026-12-01T10:24:26Z\",\"notes\":[\"계정을 다른 조직 계정으로 바꿔도 '다른 계정의 세션' 메뉴에서 멈추지 않고 대화를 이어 가요\",\"계정을 바꾸면 이전 대화의 복사본으로 이어지고, 원본은 사이드바에 그대로 남아요\",\"계정 전환 뒤 한 탭이 원본과 복사본 두 대화에 함께 연결되던 문제를 고쳤어요\",\"사이드바에서 옛 대화를 열면 그 대화를 만든 계정으로 열려요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.109/DeskDoc_0.1.109_x64-setup.exe\",\"sha256\":\"d823f6a25c98adafd329e7e613e5f58a4211a5c4166efa17e9b159871eb36f30\",\"size\":9982608,\"args\":[\"/S\"]}}}"
+  "sig": "iMaxFqR2XG4AR6A90OZ67ZiQ6qjtCP9/vtaG4YIkLyclu4Y/9Bhke1wKhfPiib8SOZMxGV/RfBIHJdsncq3LCQ==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":39,\"version\":\"0.1.111\",\"pub_date\":\"2026-12-01T17:57:33Z\",\"notes\":[\"예전 대화를 다시 열어도 옛 사용량 한도 줄 때문에 탭이 다른 계정으로 옮겨지거나 저절로 작업을 시작하지 않아요.\",\"다른 조직 계정으로 옮기면서 복사한 대화는 원본 줄이 흐리게 '이어짐'으로 보이고, 누르면 복사한 대화가 열려요.\",\"스크롤바 손잡이를 위로 끌면 대화 처음까지 저절로 넘어가던 문제를 고쳤어요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.111/DeskDoc_0.1.111_x64-setup.exe\",\"sha256\":\"2cb8a52d9c78238f0a810533afe95c8198cb9e666ebf49ed62f30b8bc1e392e9\",\"size\":9997120,\"args\":[\"/S\"]}}}"
 }
