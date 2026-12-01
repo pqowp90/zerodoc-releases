@@ -830,5 +830,28 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 37,
+    "version": "0.1.108",
+    "pub_date": "2026-12-01T09:07:55Z",
+    "notes": [
+      "처음 쓰는 PC에서는 빈 창 대신 시작 카드가 나와서 에이전트 설치, 로그인, 폴더 고르기를 차례로 안내해요",
+      "Claude Code가 없는 PC에서 탭을 열면 빨간 PowerShell 오류 대신 설치 안내가 나와요",
+      "Claude Code를 설치하면 DeskDoc을 다시 켜지 않아도 바로 알아봐요",
+      "아래 상태 바와 계정 메뉴의 계정 앞에 에이전트 표시가 붙어서 Claude와 Antigravity 계정을 구분할 수 있어요"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.108/DeskDoc_0.1.108_x64-setup.exe",
+        "sha256": "7f9ab9dd281d3979a3dd9b66bae9dac818bd9bfba37f471d8872a70c3457fd13",
+        "size": 9977967,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
