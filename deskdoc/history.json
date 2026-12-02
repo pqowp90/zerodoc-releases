@@ -942,5 +942,26 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 42,
+    "version": "0.1.114",
+    "pub_date": "2026-12-02T10:33:02Z",
+    "notes": [
+      "사진과 글을 같이 보내면 글만 먼저 가고 사진이 다음 메시지로 넘어가던 것 고침",
+      "폰: 키보드가 올라와 있을 때 상태 막대 밑 빈 자리를 없앰"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.114/DeskDoc_0.1.114_x64-setup.exe",
+        "sha256": "872f3a1409f1f5500e8959974e2418f2469019b7c5d588b3584053fd857ea00c",
+        "size": 10014770,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
