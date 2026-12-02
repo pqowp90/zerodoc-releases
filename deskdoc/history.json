@@ -898,5 +898,27 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 40,
+    "version": "0.1.112",
+    "pub_date": "2026-12-02T01:58:26Z",
+    "notes": [
+      "대화에서 Ctrl+F나 상단바 돋보기로 찾기 (폰에도 버튼)",
+      "찾은 결과 사이를 ↑ ↓로 오가고, 먼 옛날 결과도 바로 보여 줘요",
+      "폰에서 스크롤 막대를 위로 끌면 대화 처음까지 저절로 넘어가던 것 고침"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.112/DeskDoc_0.1.112_x64-setup.exe",
+        "sha256": "162bf3435ecee936e619728d8495ee04abdfc4cb745a88f1efa9795e410e8f45",
+        "size": 10005031,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
