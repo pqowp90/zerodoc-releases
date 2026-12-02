@@ -920,5 +920,27 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 41,
+    "version": "0.1.113",
+    "pub_date": "2026-12-02T08:55:45Z",
+    "notes": [
+      "보안: 짝 해제·LAN 끄기를 하면 이미 열려 있는 연결도 바로 끊겨요",
+      "보안: 폰에서 PC가 보낸 화면을 격리된 칸에서 돌려, 다른 PC의 화면이 이 폰의 열쇠에 닿지 못해요",
+      "설정 › 일반에 화면 전달 시간 표시"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.113/DeskDoc_0.1.113_x64-setup.exe",
+        "sha256": "1d0e4a581f1aef884a2cbe6807dd1602055bde2b68603fdcab3aea43de810526",
+        "size": 10003454,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
