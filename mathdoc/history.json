@@ -1,0 +1,22 @@
+[
+  {
+    "app": "mathdoc",
+    "channel": "stable",
+    "serial": 1,
+    "version": "0.1.0",
+    "pub_date": "2026-12-03T03:57:11Z",
+    "notes": [
+      "첫 공개 배포: 받은 exe 하나가 스스로 설치돼요."
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/mathdoc-v0.1.0/mathdoc.exe",
+        "sha256": "fbfac9b3f726712d5b34c9403a362fd8d275851ff42832e5233559ee479337c1",
+        "size": 2027520,
+        "args": [
+          "--install"
+        ]
+      }
+    }
+  }
+]
