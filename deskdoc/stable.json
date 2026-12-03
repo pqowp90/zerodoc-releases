@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "nr8bvZH3asovqTx7OGM4cZeZfD2461W0o4i1+ohKXVZBc5kdu/nWJJTwzMgkZDntueCDtFx33D1fVGBcUZ/lDg==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":42,\"version\":\"0.1.114\",\"pub_date\":\"2026-12-02T10:33:02Z\",\"notes\":[\"사진과 글을 같이 보내면 글만 먼저 가고 사진이 다음 메시지로 넘어가던 것 고침\",\"폰: 키보드가 올라와 있을 때 상태 막대 밑 빈 자리를 없앰\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.114/DeskDoc_0.1.114_x64-setup.exe\",\"sha256\":\"872f3a1409f1f5500e8959974e2418f2469019b7c5d588b3584053fd857ea00c\",\"size\":10014770,\"args\":[\"/S\"]}}}"
+  "sig": "iLEGns6ZJABPF+LehEcBAcgByAVyU6hQ3ujcUQ8Sl/X87De5KgvLz3AmcWdCH68CcbsYZs4Fou9draacNPuqCw==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":43,\"version\":\"0.1.115\",\"pub_date\":\"2026-12-03T11:49:12Z\",\"notes\":[\"사이드바: 작업 중인 대화가 하위 폴더로 들어가면 그 프로젝트의 대화가 통째로 사라지고 하위 폴더 이름의 프로젝트가 생기던 것 고침\",\"채팅: 영상 블록이 그림보다 넓어 오른쪽이 비던 것 고침\",\"창: 영상 위에 마우스를 올리면 파일 경로 툴팁이 뜨던 것 고침\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.115/DeskDoc_0.1.115_x64-setup.exe\",\"sha256\":\"ebb49533daf11d01125548e941775be0c60d1dd1fdb86d68f24f1cf55a5c39c9\",\"size\":10007443,\"args\":[\"/S\"]}}}"
 }
