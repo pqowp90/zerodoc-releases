@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "waKSj+NbgG+pU9CBzfaQWsxxMgBi0P25b05spDoCkRbOpmJgtrso2G+s49NiCZD51uLPWJQbhviGZsP2yI1ZCA==",
-  "payload": "{\"app\":\"mathdoc\",\"channel\":\"stable\",\"serial\":1,\"version\":\"0.1.0\",\"pub_date\":\"2026-12-03T03:57:11Z\",\"notes\":[\"첫 공개 배포: 받은 exe 하나가 스스로 설치돼요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/mathdoc-v0.1.0/mathdoc.exe\",\"sha256\":\"fbfac9b3f726712d5b34c9403a362fd8d275851ff42832e5233559ee479337c1\",\"size\":2027520,\"args\":[\"--install\"]}}}"
+  "sig": "pf2B7gTSLyaFMqRiSMHm0kHabJQNqpB+fXUizfBecFD1k6LHOA9FxxlgVqWh8u9UIgghbHZz0tFo19ZhSXT5Aw==",
+  "payload": "{\"app\":\"mathdoc\",\"channel\":\"stable\",\"serial\":2,\"version\":\"0.1.1\",\"pub_date\":\"2026-12-03T10:38:02Z\",\"notes\":[\"결과 글자를 끌어 골라 복사할 수 있어요. 단추 글자가 골라지지 않아요. 처음 켤 때 숫자가 작게 나오던 것, 오류·메모리 때 단추 색을 고쳤어요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/mathdoc-v0.1.1/mathdoc.exe\",\"sha256\":\"cdf1d8b8c8d89e5399520b10e883203371f60999e77c0ba221e2c366fbc15345\",\"size\":2031104,\"args\":[\"--install\"]}}}"
 }
