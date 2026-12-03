@@ -1,0 +1,22 @@
+[
+  {
+    "app": "memodoc",
+    "channel": "stable",
+    "serial": 1,
+    "version": "0.1.0",
+    "pub_date": "2026-12-03T03:57:22Z",
+    "notes": [
+      "첫 공개 배포: 받은 exe 하나가 스스로 설치돼요."
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/memodoc-v0.1.0/memodoc.exe",
+        "sha256": "597266075a133575801ce81ab3a4cfe90ee3d5aa7e377618f96306fd2182ee72",
+        "size": 2190336,
+        "args": [
+          "--install"
+        ]
+      }
+    }
+  }
+]
