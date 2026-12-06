@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "cAiUQZNjpdyqdDP7XrgUpICoMBvTyd55XxOBDVbekuQJMWsg4AVBSMcHZ/fs+S32X3WsgnjBOT/JBi/ccHeOCw==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":44,\"version\":\"0.1.117\",\"pub_date\":\"2026-12-06T18:47:14Z\",\"notes\":[\"화면을 좌우로 나눠 두 탭을 나란히 볼 수 있어요.\",\"대화창 위에 열린 탭 줄이 생겼어요.\",\"원격 PC 창이 앱 안 창으로 열리고, 연결 허용 요청도 앱 안에서 받아요.\",\"Ctrl +/-로 확대할 때 배율이 퍼센트로 보여요.\",\"3D 모델을 끌어서 옮길 수 있어요.\",\"폰에서 PC 창을 덮어 쓸 수 있어요.\",\"사이드바에서 대화가 사라지던 문제, 영상 관련 문제, 원격 창 제목 등을 고쳤어요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.117/DeskDoc_0.1.117_x64-setup.exe\",\"sha256\":\"083e1bfb2e081051be739ae9323f85b64b96bc7e0330ad8e7e20001e226df2bf\",\"size\":10678121,\"args\":[\"/S\"]}}}"
+  "sig": "KURz23Nw+78Lrru+sPBmY/kM+nhRTaH4reJyt2Ce+vcUG0g+L0i0aRs+sbtGXDRwMHf/R0+3mgcBnaLI4AFcAg==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":45,\"version\":\"0.1.118\",\"pub_date\":\"2026-12-06T19:21:27Z\",\"notes\":[\"탭이 많으면 탭이 줄어들다가, 더 많아지면 탭 줄을 휠로 옆으로 넘길 수 있어요.\",\"탭 사이에 구분선이 생겼어요.\",\"탭 줄의 높이와 여백을 다듬었고, 지금 보는 탭이 아래 화면과 이어져 보여요.\",\"새 창(네이티브)에서 탭이 넘치면 탭 줄 아래가 비던 문제를 고쳤어요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.118/DeskDoc_0.1.118_x64-setup.exe\",\"sha256\":\"4a6ef6832e830084a7d432392ccdfdcbc498fd1965ccf1548b957e22444fcc60\",\"size\":10663725,\"args\":[\"/S\"]}}}"
 }

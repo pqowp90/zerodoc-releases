@@ -1011,5 +1011,28 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 45,
+    "version": "0.1.118",
+    "pub_date": "2026-12-06T19:21:27Z",
+    "notes": [
+      "탭이 많으면 탭이 줄어들다가, 더 많아지면 탭 줄을 휠로 옆으로 넘길 수 있어요.",
+      "탭 사이에 구분선이 생겼어요.",
+      "탭 줄의 높이와 여백을 다듬었고, 지금 보는 탭이 아래 화면과 이어져 보여요.",
+      "새 창(네이티브)에서 탭이 넘치면 탭 줄 아래가 비던 문제를 고쳤어요."
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.118/DeskDoc_0.1.118_x64-setup.exe",
+        "sha256": "4a6ef6832e830084a7d432392ccdfdcbc498fd1965ccf1548b957e22444fcc60",
+        "size": 10663725,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
