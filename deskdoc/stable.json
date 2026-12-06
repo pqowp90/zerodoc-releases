@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "KURz23Nw+78Lrru+sPBmY/kM+nhRTaH4reJyt2Ce+vcUG0g+L0i0aRs+sbtGXDRwMHf/R0+3mgcBnaLI4AFcAg==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":45,\"version\":\"0.1.118\",\"pub_date\":\"2026-12-06T19:21:27Z\",\"notes\":[\"탭이 많으면 탭이 줄어들다가, 더 많아지면 탭 줄을 휠로 옆으로 넘길 수 있어요.\",\"탭 사이에 구분선이 생겼어요.\",\"탭 줄의 높이와 여백을 다듬었고, 지금 보는 탭이 아래 화면과 이어져 보여요.\",\"새 창(네이티브)에서 탭이 넘치면 탭 줄 아래가 비던 문제를 고쳤어요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.118/DeskDoc_0.1.118_x64-setup.exe\",\"sha256\":\"4a6ef6832e830084a7d432392ccdfdcbc498fd1965ccf1548b957e22444fcc60\",\"size\":10663725,\"args\":[\"/S\"]}}}"
+  "sig": "rMqaWMKiJluIcI3saH6QKSkOSJfPqQxP49nio9FY5PIVNUB3c1sTcur12M8B4bsOevxIL9YyW1zsIixbYzuLBw==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":46,\"version\":\"0.1.119\",\"pub_date\":\"2026-12-06T19:49:15Z\",\"notes\":[\"폰이나 다른 기기를 처음 연결하면 PC의 화면 설정으로 시작해요\",\"기기에서 직접 바꾼 화면 설정은 그 기기 것으로 계속 남아요\",\"PC에서 화면 설정을 바꾸면 아직 안 바꾼 기기도 바로 따라가요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.119/DeskDoc_0.1.119_x64-setup.exe\",\"sha256\":\"31302fe63b4c6591a08ed097ac68a368d31ce71fbb77e422d54883fe56bfce1b\",\"size\":10677864,\"args\":[\"/S\"]}}}"
 }

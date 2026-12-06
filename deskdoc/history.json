@@ -1034,5 +1034,27 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 46,
+    "version": "0.1.119",
+    "pub_date": "2026-12-06T19:49:15Z",
+    "notes": [
+      "폰이나 다른 기기를 처음 연결하면 PC의 화면 설정으로 시작해요",
+      "기기에서 직접 바꾼 화면 설정은 그 기기 것으로 계속 남아요",
+      "PC에서 화면 설정을 바꾸면 아직 안 바꾼 기기도 바로 따라가요"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.119/DeskDoc_0.1.119_x64-setup.exe",
+        "sha256": "31302fe63b4c6591a08ed097ac68a368d31ce71fbb77e422d54883fe56bfce1b",
+        "size": 10677864,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
