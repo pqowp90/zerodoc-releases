@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "iLEGns6ZJABPF+LehEcBAcgByAVyU6hQ3ujcUQ8Sl/X87De5KgvLz3AmcWdCH68CcbsYZs4Fou9draacNPuqCw==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":43,\"version\":\"0.1.115\",\"pub_date\":\"2026-12-03T11:49:12Z\",\"notes\":[\"사이드바: 작업 중인 대화가 하위 폴더로 들어가면 그 프로젝트의 대화가 통째로 사라지고 하위 폴더 이름의 프로젝트가 생기던 것 고침\",\"채팅: 영상 블록이 그림보다 넓어 오른쪽이 비던 것 고침\",\"창: 영상 위에 마우스를 올리면 파일 경로 툴팁이 뜨던 것 고침\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.115/DeskDoc_0.1.115_x64-setup.exe\",\"sha256\":\"ebb49533daf11d01125548e941775be0c60d1dd1fdb86d68f24f1cf55a5c39c9\",\"size\":10007443,\"args\":[\"/S\"]}}}"
+  "sig": "cAiUQZNjpdyqdDP7XrgUpICoMBvTyd55XxOBDVbekuQJMWsg4AVBSMcHZ/fs+S32X3WsgnjBOT/JBi/ccHeOCw==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":44,\"version\":\"0.1.117\",\"pub_date\":\"2026-12-06T18:47:14Z\",\"notes\":[\"화면을 좌우로 나눠 두 탭을 나란히 볼 수 있어요.\",\"대화창 위에 열린 탭 줄이 생겼어요.\",\"원격 PC 창이 앱 안 창으로 열리고, 연결 허용 요청도 앱 안에서 받아요.\",\"Ctrl +/-로 확대할 때 배율이 퍼센트로 보여요.\",\"3D 모델을 끌어서 옮길 수 있어요.\",\"폰에서 PC 창을 덮어 쓸 수 있어요.\",\"사이드바에서 대화가 사라지던 문제, 영상 관련 문제, 원격 창 제목 등을 고쳤어요.\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.117/DeskDoc_0.1.117_x64-setup.exe\",\"sha256\":\"083e1bfb2e081051be739ae9323f85b64b96bc7e0330ad8e7e20001e226df2bf\",\"size\":10678121,\"args\":[\"/S\"]}}}"
 }

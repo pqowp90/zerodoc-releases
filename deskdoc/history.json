@@ -985,5 +985,31 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 44,
+    "version": "0.1.117",
+    "pub_date": "2026-12-06T18:47:14Z",
+    "notes": [
+      "화면을 좌우로 나눠 두 탭을 나란히 볼 수 있어요.",
+      "대화창 위에 열린 탭 줄이 생겼어요.",
+      "원격 PC 창이 앱 안 창으로 열리고, 연결 허용 요청도 앱 안에서 받아요.",
+      "Ctrl +/-로 확대할 때 배율이 퍼센트로 보여요.",
+      "3D 모델을 끌어서 옮길 수 있어요.",
+      "폰에서 PC 창을 덮어 쓸 수 있어요.",
+      "사이드바에서 대화가 사라지던 문제, 영상 관련 문제, 원격 창 제목 등을 고쳤어요."
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.117/DeskDoc_0.1.117_x64-setup.exe",
+        "sha256": "083e1bfb2e081051be739ae9323f85b64b96bc7e0330ad8e7e20001e226df2bf",
+        "size": 10678121,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
