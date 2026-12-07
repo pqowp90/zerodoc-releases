@@ -1056,5 +1056,25 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 47,
+    "version": "0.1.120",
+    "pub_date": "2026-12-07T09:13:08Z",
+    "notes": [
+      "위 탭 줄에도 서브 에이전트와 셸 작업이 보여요\n네이티브 원격 창이 대화를 '불러오는 중'에서 멈추던 문제를 고쳤어요\n원격 창에서 파일 수정 내역이 빠지던 문제를 고쳤어요"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.120/DeskDoc_0.1.120_x64-setup.exe",
+        "sha256": "090fc5be0be9c0c03cd1ae3bd3562b345fcfa5643b8d33252bd5b2c10943914a",
+        "size": 10681413,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
