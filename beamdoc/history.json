@@ -1,0 +1,25 @@
+[
+  {
+    "app": "beamdoc",
+    "channel": "stable",
+    "serial": 1,
+    "version": "0.1.18",
+    "pub_date": "2026-12-07T06:09:56Z",
+    "notes": [
+      "BeamDoc 첫 공개 버전",
+      "클립보드: 복사한 글과 이미지를 두 PC가 Ctrl+C/V로 주고받아요(기본 켬)"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/beamdoc-v0.1.18/BeamDoc_Setup_v0.1.18.exe",
+        "sha256": "7c1dab40bd7d102819576bd20c1a18cf6464e76bca081597c22fea07e1cc1c1e",
+        "size": 5427873,
+        "args": [
+          "/VERYSILENT",
+          "/SUPPRESSMSGBOXES",
+          "/NORESTART"
+        ]
+      }
+    }
+  }
+]
