@@ -1123,5 +1123,28 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 50,
+    "version": "0.1.128",
+    "pub_date": "2026-12-08T10:51:18Z",
+    "notes": [
+      "대화 화면에서 휠 버튼을 눌러 자동 스크롤할 수 있어요 (켜 두면 창 밖으로 나가도 따라가요)",
+      "빈 입력창에서 ↑를 누르면 아직 안 들어간 메시지를 다시 꺼내 고칠 수 있어요",
+      "터미널에서 ↑로 꺼낸 메시지가 턴이 끝나면 저절로 보내지던 문제를 고쳤어요",
+      "옮길 계정이 없으면 대기 카드를 띄우고, 한도가 풀리면 닫힌 대화도 다시 열어 이어서 해요"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.128/DeskDoc_0.1.128_x64-setup.exe",
+        "sha256": "82131d46635a8c7511607bae6b72b3bb4a92c3368a3feda4b243476264347054",
+        "size": 10810729,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
