@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "KEOhzaLU0m8J/0BtLyQO914kGry1jTLNUzhUV8Ba8klcCOPmPjjaCBziq07ZaElox99UqtQgr4S44Gl5f2b1Ag==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":50,\"version\":\"0.1.128\",\"pub_date\":\"2026-12-08T10:51:18Z\",\"notes\":[\"대화 화면에서 휠 버튼을 눌러 자동 스크롤할 수 있어요 (켜 두면 창 밖으로 나가도 따라가요)\",\"빈 입력창에서 ↑를 누르면 아직 안 들어간 메시지를 다시 꺼내 고칠 수 있어요\",\"터미널에서 ↑로 꺼낸 메시지가 턴이 끝나면 저절로 보내지던 문제를 고쳤어요\",\"옮길 계정이 없으면 대기 카드를 띄우고, 한도가 풀리면 닫힌 대화도 다시 열어 이어서 해요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.128/DeskDoc_0.1.128_x64-setup.exe\",\"sha256\":\"82131d46635a8c7511607bae6b72b3bb4a92c3368a3feda4b243476264347054\",\"size\":10810729,\"args\":[\"/S\"]}}}"
+  "sig": "/sXajVEHt/dMJjualB+opon6HLAEB1uYfrazmvg1FbrwuRERi3azwneItkDZKiAt2OcbH9C7FoUyqqfFBULbDQ==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":51,\"version\":\"0.1.129\",\"pub_date\":\"2026-12-09T03:37:16Z\",\"notes\":[\"터미널에서 마우스를 쓰는 프로그램(Claude Code 풀스크린 화면 등)을 클릭으로 다룰 수 있어요: 입력창 커서 옮기기, diff 창 닫기\",\"폰: 데스크탑이 답하기 전엔 연결 점이 빨간색이고, 끊긴 동안엔 전송하지 않아요\",\"다른 PC 창에서 연결이 끊긴 뒤 전송하면 입력한 글이 그대로 남아요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.129/DeskDoc_0.1.129_x64-setup.exe\",\"sha256\":\"84cf6e0e501d0e63d3acee9786181921bf9fa24c095682bd8b160d173389b56e\",\"size\":10819610,\"args\":[\"/S\"]}}}"
 }

@@ -1146,5 +1146,27 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 51,
+    "version": "0.1.129",
+    "pub_date": "2026-12-09T03:37:16Z",
+    "notes": [
+      "터미널에서 마우스를 쓰는 프로그램(Claude Code 풀스크린 화면 등)을 클릭으로 다룰 수 있어요: 입력창 커서 옮기기, diff 창 닫기",
+      "폰: 데스크탑이 답하기 전엔 연결 점이 빨간색이고, 끊긴 동안엔 전송하지 않아요",
+      "다른 PC 창에서 연결이 끊긴 뒤 전송하면 입력한 글이 그대로 남아요"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.129/DeskDoc_0.1.129_x64-setup.exe",
+        "sha256": "84cf6e0e501d0e63d3acee9786181921bf9fa24c095682bd8b160d173389b56e",
+        "size": 10819610,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]
