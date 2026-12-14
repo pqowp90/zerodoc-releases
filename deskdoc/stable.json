@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "/sXajVEHt/dMJjualB+opon6HLAEB1uYfrazmvg1FbrwuRERi3azwneItkDZKiAt2OcbH9C7FoUyqqfFBULbDQ==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":51,\"version\":\"0.1.129\",\"pub_date\":\"2026-12-09T03:37:16Z\",\"notes\":[\"터미널에서 마우스를 쓰는 프로그램(Claude Code 풀스크린 화면 등)을 클릭으로 다룰 수 있어요: 입력창 커서 옮기기, diff 창 닫기\",\"폰: 데스크탑이 답하기 전엔 연결 점이 빨간색이고, 끊긴 동안엔 전송하지 않아요\",\"다른 PC 창에서 연결이 끊긴 뒤 전송하면 입력한 글이 그대로 남아요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.129/DeskDoc_0.1.129_x64-setup.exe\",\"sha256\":\"84cf6e0e501d0e63d3acee9786181921bf9fa24c095682bd8b160d173389b56e\",\"size\":10819610,\"args\":[\"/S\"]}}}"
+  "sig": "1nzl/WvK9e0IoASt/iBtL9IQVcHITrblHTKanfS9RO5SGApkQDFv98JkK8XKNrEx5ZI5qH81uzFP838tFDZ0Ag==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":52,\"version\":\"0.1.136\",\"pub_date\":\"2026-12-14T04:47:19Z\",\"notes\":[\"시작 카드에서 설치를 누르면 Claude Code·Antigravity를 DeskDoc이 대신 설치해요\",\"상단 바 제로피클 버튼으로 제로피클 대화를 열고, 화면 위에 뜨는 창으로도 띄울 수 있어요\",\"안 읽은 답이 있는 탭은 에이전트가 설명을 시작하는 곳에서 열려요\",\"폰: 메뉴 버튼 옆 버튼으로 상단 탭 줄을 켜고 끌 수 있어요\",\"고정한 대화의 탭은 오래 쉬어도 자동으로 닫히지 않아요\",\"설정 › 일반에 Windows 시작할 때 켜기 스위치가 생겼어요\",\"계정을 옮긴 대화에서 정리 전 기록이 안 보이던 문제를 고쳤어요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.136/DeskDoc_0.1.136_x64-setup.exe\",\"sha256\":\"6537fd43c77c278617c9eeb35e7b3b91b4d4f4590e3bd11e8765728768278ed2\",\"size\":10924919,\"args\":[\"/S\"]}}}"
 }
