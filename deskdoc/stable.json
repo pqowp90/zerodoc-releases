@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "85XZImLRB6D7rhoW29O+qHoV1wIkXQnlfzdkfNGQqQpvOHTeReDWILcO6JEb0Snlgx9KY+L9KQmY67MxRzBdCQ==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":54,\"version\":\"0.1.140\",\"pub_date\":\"2026-12-15T11:12:37Z\",\"notes\":[\"Claude 정지 버튼·Esc로 멈춘 뒤 대기 메시지와 백그라운드 작업 때문에 턴이 다시 돌던 문제 해결\",\"정지 시 대기 중인 메시지는 입력창으로 되돌리고 실행 중인 백그라운드 셸·서브에이전트도 함께 정리\",\"정지 직후 예약된 압축·계정 이동이 자동 실행되지 않도록 차단\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.140/DeskDoc_0.1.140_x64-setup.exe\",\"sha256\":\"5593efaba1d2cafbba4ce469535b29d1384479d7c2a772a411d07a63c94488a5\",\"size\":10965305,\"args\":[\"/S\"]}}}"
+  "sig": "vN2aqbJUwuM+W+8wG1xLwxiBtQcQGAiSWbF1ZbjqE5BLKZ6Ftu+btkwgrKLhh9na8wm5U0g2MDiw4BmgTU5zCQ==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":55,\"version\":\"0.1.141\",\"pub_date\":\"2026-12-15T12:41:42Z\",\"notes\":[\"안티그래비티 탭이 켜지면서 다른 계정으로 로그인되던 문제를 고쳤어요\",\"안티그래비티 탭의 사용량 막대가 실제로 쓰는 계정의 숫자를 보여줘요\",\"DeskDoc과 DeskDoc Dev를 같이 켜 둬도 안티그래비티 계정이 섞이지 않아요 (둘 다 새 버전일 때)\",\"앱을 켤 때 안티그래비티 탭이 사용량 확인을 기다리지 않고 먼저 열려요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.141/DeskDoc_0.1.141_x64-setup.exe\",\"sha256\":\"6082869f77eff335f83a112df066309b55838292251721f2c6396e7f182454b9\",\"size\":10970489,\"args\":[\"/S\"]}}}"
 }
