@@ -1292,5 +1292,28 @@
         ]
       }
     }
+  },
+  {
+    "app": "deskdoc",
+    "channel": "stable",
+    "serial": 57,
+    "version": "0.1.144",
+    "pub_date": "2026-12-17T20:43:55Z",
+    "notes": [
+      "아이폰에서 키보드가 올라와도 입력칸이 키보드 밑에 가려지던 문제 고침",
+      "아이폰에서 가로 영상 전체화면을 누르면 돌려서 크게 보여줌",
+      "폰에서 PC의 로컬 페이지 열기 (개발자 계정 전용)",
+      "이미지 뷰어·오버레이가 Esc로 올바른 순서대로 닫힘"
+    ],
+    "platforms": {
+      "windows-x86_64": {
+        "url": "https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.144/DeskDoc_0.1.144_x64-setup.exe",
+        "sha256": "bba36d37b41fb6501ee0ebddf38d0ab23665b8dc7c60baadb370289369d565d4",
+        "size": 11012892,
+        "args": [
+          "/S"
+        ]
+      }
+    }
   }
 ]

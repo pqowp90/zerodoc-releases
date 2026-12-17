@@ -1,5 +1,5 @@
 {
   "key_id": "03420422426d51c2",
-  "sig": "VKeDPwYsgHAysSVxpke2j0jUjzPqmTBAIHFexkgS1YcIJs8nqFMi+vH3H0RFcVquY/pTTkxBtMhbiOjHeLNFBQ==",
-  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":56,\"version\":\"0.1.142\",\"pub_date\":\"2026-12-15T13:11:07Z\",\"notes\":[\"영상 막대를 넘기면 화면이 멈추고 소리만 나오던 문제를 고쳤어요\",\"영상 막대를 끄는 동안에도 그 자리의 장면이 바로 보여요\",\"영상에서 다른 위치로 옮길 때 더 빨리 이어서 재생돼요\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.142/DeskDoc_0.1.142_x64-setup.exe\",\"sha256\":\"04471cc59843ec64f5685bb6c4566d1adf6948d271386f62aeb4ea9de4906161\",\"size\":10982776,\"args\":[\"/S\"]}}}"
+  "sig": "hlvADAvJj0XfxzgDf58xYgR3c2xT962Cx3OlooIH8MypSDiYMU5LiGUw3jaIOspKCTX0wEi5JXKmhJ2JIzv5BQ==",
+  "payload": "{\"app\":\"deskdoc\",\"channel\":\"stable\",\"serial\":57,\"version\":\"0.1.144\",\"pub_date\":\"2026-12-17T20:43:55Z\",\"notes\":[\"아이폰에서 키보드가 올라와도 입력칸이 키보드 밑에 가려지던 문제 고침\",\"아이폰에서 가로 영상 전체화면을 누르면 돌려서 크게 보여줌\",\"폰에서 PC의 로컬 페이지 열기 (개발자 계정 전용)\",\"이미지 뷰어·오버레이가 Esc로 올바른 순서대로 닫힘\"],\"platforms\":{\"windows-x86_64\":{\"url\":\"https://github.com/pqowp90/zerodoc-releases/releases/download/deskdoc-v0.1.144/DeskDoc_0.1.144_x64-setup.exe\",\"sha256\":\"bba36d37b41fb6501ee0ebddf38d0ab23665b8dc7c60baadb370289369d565d4\",\"size\":11012892,\"args\":[\"/S\"]}}}"
 }
